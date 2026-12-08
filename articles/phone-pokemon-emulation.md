@@ -87,7 +87,7 @@ iPhone 路线 2024 年之后明显松绑：欧盟侧载政策 + 美国市场政�
 
 如果不想装 App、不想找 ROM、甚至用的是别人的设备，浏览器方案是体验门槛最低的路线：打开网页 → 选游戏 → 直接开玩。
 
-目前这类站点里做得比较完整的是 **PlayRetroHub**（playretrohub.com）：
+目前这类站点里做得比较完整的是 **[PlayRetroHub](https://playretrohub.com)**：
 
 - **免下载免安装**：模拟器以 WebAssembly 跑在浏览器里，iOS / Android / PC 通吃，Safari、Chrome、微信内置浏览器都能跑
 - **游戏库全**：内置了上万款复古游戏，宝可梦第一到第五世代的作品基本都能找到，还有多语言版本（包括中文 ROM）
@@ -159,9 +159,9 @@ GBA 时代的宝可梦金手指生态极其丰富：遇宠码、大师球、穿�
 | 你的情况 | 推荐路线 |
 |---|---|
 | Android 手机，只想安静玩单机剧情 | 方案一：GBA 用 Pizza Boy / My Boy!，NDS 用 DraStic |
-| Android 手机，不想装一堆 App | 方案三：浏览器打开 playretrohub.com 直接玩 |
+| Android 手机，不想装一堆 App | 方案三：浏览器打开 [PlayRetroHub](https://playretrohub.com) 直接玩 |
 | iPhone，想长期玩 | 方案二：App Store 装 Delta（商店没有就侧载） |
-| iPhone，只想偶尔怀旧两把 | 方案三：浏览器在线玩，什么都不用装 |
+| iPhone，只想偶尔怀旧两把 | 方案三：浏览器打开 [PlayRetroHub](https://playretrohub.com) 在线玩，什么都不用装 |
 | 家里有 PC，追求最高画质 | 方案四：PC 跑模拟器 + Moonlight 串流 |
 | 存档想一辈子不丢 | 任何方案 + 定期把 .sav 存档导出备份到网盘 |
 
