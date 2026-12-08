@@ -1,4 +1,4 @@
-# Emulator Gaming Guide
+# Awesome Emulator Gaming
 
 收集、整理和对比当前各种「玩复古/模拟器游戏」方案的开放式知识库，内容以 Markdown 为主，面向普通玩家：不折腾、看得懂、能直接照做。
 
