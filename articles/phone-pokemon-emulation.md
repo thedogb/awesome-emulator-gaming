@@ -1,5 +1,7 @@
 # 手机玩宝可梦游戏方案对比
 
+**语言**: [中文](phone-pokemon-emulation.md) | [English](phone-pokemon-emulation.en.md) | [日本語](phone-pokemon-emulation.ja.md) | [更多语言](../README.md#languages)
+
 收集和对比当前在手机上运行宝可梦游戏（第一至第五世代）的各种方案。文章按"背景知识 → 模拟器清单 → 四种游玩路线 → 宝可梦专项问题 → 选型"组织，尽量把相关内容收全，方便对照查阅。
 
 ## 目录
